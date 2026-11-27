@@ -1,0 +1,6 @@
+2026-11-27T13:04:34.758382800+01:00	othmane@example.test	AUTHENTIFIER	SUCCÈS : Connexion réussie.
+2026-11-27T13:04:36.088530500+01:00	admin@example.test	AUTHENTIFIER	SUCCÈS : Connexion réussie.
+2026-11-27T13:04:37.097431200+01:00	admin@example.test	AUTHENTIFIER	SUCCÈS : Connexion réussie.
+2026-11-27T13:04:37.197801400+01:00	othmane@example.test	AJOUTER	SUCCÈS : Réservation ajoutée (n° 1).
+2026-11-27T13:04:37.246651300+01:00	admin@example.test	AJOUTER	ÉCHEC : Salle indisponible pour ce créneau.
+2026-11-27T13:04:37.285823+01:00	admin@example.test	RESERVATIONS	SUCCÈS : Réservations chargées.

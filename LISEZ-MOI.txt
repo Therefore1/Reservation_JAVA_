@@ -1,0 +1,24 @@
+Réservation de salles — Othmane El Messaoudi
+
+Les sources Java sont dans src. La remise inclut ReservationClient.jar,
+ReservationServer.jar et ReservationDB.sql via le lien Google Drive.
+
+1. Importer ReservationDB.sql dans MySQL 8 ou dans MariaDB (XAMPP).
+2. Avec Java 17 ou plus récent, lancer le serveur dans un terminal :
+       java -jar ReservationServer.jar
+   Saisir le mot de passe MySQL. Le compte MySQL par défaut est root.
+   La base ReservationDB est attendue sur 127.0.0.1:3306.
+   Le serveur Java écoute sur 127.0.0.1:5000, le port demandé par l'énoncé.
+   Pour adapter la connexion MySQL, définir RESERVATION_DB_USER ou
+   RESERVATION_DB_URL dans l'environnement.
+3. Laisser le serveur tourner et lancer un client dans un autre terminal :
+       java -jar ReservationClient.jar
+   Répéter pour ouvrir plusieurs clients.
+
+Comptes de démonstration
+Administrateur — admin@example.test / admin123
+Utilisateur — othmane@example.test / user123
+
+Test rapide
+Deux clients demandent Salle A à une date libre, de 09:00 à 10:00 et de
+09:30 à 10:30. Une seule demande doit être acceptée.

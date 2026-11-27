@@ -1,0 +1,2 @@
+id;idUtilisateur;idSalle;date;heureDebut;heureFin;motif;statut
+1;2;1;2031-05-20;09:00;10:00;"Essai client 1";"CONFIRMEE"
